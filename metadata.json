@@ -1,0 +1,6 @@
+{
+  "name": "Nexora WMS",
+  "description": "Enterprise 3PL multi-client warehouse management platform with interactive 3D isometric warehouse control tower, inbound/outbound fulfillment, inventory ledger, automation workflows, equipment monitoring, billing, and SLA analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
